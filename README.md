@@ -42,44 +42,6 @@ Aplicación web full-stack para gestión de contactos, construida con **React + 
 
 ---
 
-## 📋 Estructura del proyecto
-
-```
-proyecto/
-├── backend/
-│   ├── src/
-│   │   ├── config/
-│   │   │   └── dynamodb.js          # Cliente AWS SDK v3
-│   │   ├── controllers/
-│   │   │   └── contactosController.js  # Lógica CRUD DynamoDB
-│   │   ├── middleware/
-│   │   │   ├── errorHandler.js      # Manejo centralizado de errores
-│   │   │   └── validate.js          # Validación y sanitización
-│   │   ├── routes/
-│   │   │   └── contactos.js         # Rutas REST
-│   │   └── index.js                 # Entrada del servidor
-│   ├── .env.example
-│   └── package.json
-│
-└── frontend/
-    ├── src/
-    │   ├── api/
-    │   │   └── contactos.js         # Cliente Axios
-    │   ├── components/
-    │   │   ├── Navbar.jsx
-    │   │   ├── ContactoForm.jsx     # Formulario reutilizable
-    │   │   └── ConfirmModal.jsx     # Modal de confirmación
-    │   ├── pages/
-    │   │   ├── ContactosList.jsx    # READ + búsqueda + paginación
-    │   │   ├── ContactoCreate.jsx   # CREATE
-    │   │   ├── ContactoEdit.jsx     # UPDATE (con pre-carga)
-    │   │   └── ContactoDetail.jsx   # READ detalle + DELETE
-    │   ├── App.jsx
-    │   ├── main.jsx
-    │   └── index.css
-    ├── .env.example
-    └── package.json
-```
 
 ---
 
